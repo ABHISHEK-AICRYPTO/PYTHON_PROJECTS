@@ -10,6 +10,8 @@ A lightweight Python command-line utility that converts any URL or text into a h
 - **Clean Formatting:** Uses `box_size=10` and `border=4` with crisp black-and-white contrast for easy scanning.
 
 ---
+### 📸 Sample Output QR Code
+![Sample QR Code](Linked.in.jpg)
 
 ## 📋 Prerequisites
 
